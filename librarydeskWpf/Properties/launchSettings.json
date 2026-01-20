@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "librarydeskWpf": {
+      "commandName": "Project",
+      "commandLineArgs": "--start"
+    }
+  }
+}
